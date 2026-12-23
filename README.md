@@ -1,4 +1,4 @@
-# CSAS 2026 - Introduction to Visualization
+# CSAS 2026 - Introduction to Python
 
 Date: April 11, 2026 
 
